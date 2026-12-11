@@ -6,11 +6,7 @@
 <div align="center">
 
 <!-- ===== Responsive Light / Dark Banner ===== -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,20&height=200&section=header&text=Ishan%20Maji&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer&descSize=20&descAlignY=58">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,20&height=200&section=header&text=Ishan%20Maji&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer&descSize=20&descAlignY=58">
-  <img alt="Ishan Maji Banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,20&height=200&section=header&text=Ishan%20Maji&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer&descSize=20&descAlignY=58" width="100%">
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,20&height=200&section=header&text=Ishan%20Maji&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Ishan Maji Banner" />
 
 <br><br>
 
